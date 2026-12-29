@@ -2,7 +2,7 @@
 
 # perish
 
-https://perish.site
+https://bell-kevin.github.io/perish/
 
 **A local-first ledger of things that end.**
 
